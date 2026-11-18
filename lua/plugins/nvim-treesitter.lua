@@ -2,11 +2,11 @@ return {
 	plugins = { 'https://github.com/nvim-treesitter/nvim-treesitter' },
 	setup = function()
 		local languages = {
+			'c',
 			'c3',
 			'gdscript',
 			'go',
 			'lua',
-			'python',
 			'rust',
 			'sql',
 			'typst',
