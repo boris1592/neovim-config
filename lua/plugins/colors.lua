@@ -1,7 +1,4 @@
 return {
-	plugins = { 'https://github.com/loctvl842/monokai-pro.nvim' },
-	setup = function()
-		require('monokai-pro').setup()
-		vim.cmd.colorscheme('monokai-pro-spectrum')
-	end,
+	plugins = { 'https://github.com/edeneast/nightfox.nvim' },
+	setup = function() vim.cmd.colorscheme('carbonfox') end,
 }
